@@ -1,7 +1,7 @@
 {
   "name": "@artale/pi-health",
-  "version": "1.0.0",
-  "description": "Session health dashboard for Pi. Uptime, token rate, error count, tool stats — all in one view.",
+  "version": "1.1.0",
+  "description": "Session health with error diagnosis for Pi. Detects error patterns, warns on degradation, tracks tool reliability.",
   "keywords": ["pi-package"],
   "license": "MIT",
   "author": "artale",
