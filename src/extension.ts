@@ -9,7 +9,7 @@
  * /health errors    — list all errors this session
  * /health reset     — reset counters
  */
-import type { ExtensionAPI } from '@anthropic-ai/claude-code'
+import type { ExtensionAPI } from '@earendil-works/pi-coding-agent'
 
 interface ErrorRecord { toolName: string; message: string; timestamp: number; count: number }
 
@@ -188,7 +188,7 @@ export default function init(pi: ExtensionAPI) {
     }
   })
 
-  pi.addCommand({ name: 'health', description: 'Session health with error diagnosis',
+  pi.registerCommand('health', {description: 'Session health with error diagnosis',
     handler: async (args) => {
       const sub = args.trim().toLowerCase()
       if (sub === 'diagnose') { pi.sendMessage({ content: formatDiagnosis(), display: true }, { triggerTurn: false }); return }
@@ -204,8 +204,8 @@ export default function init(pi: ExtensionAPI) {
     }
   })
 
-  pi.addTool({ name: 'health_check', description: 'Session health score with error pattern diagnosis.',
-    parameters: { type: 'object', properties: {} }, handler: async () => formatHealth() })
-  pi.addTool({ name: 'health_diagnose', description: 'Diagnose session errors — patterns, tool reliability, suggestions.',
-    parameters: { type: 'object', properties: {} }, handler: async () => formatDiagnosis() })
+  pi.registerTool({ name: 'health_check', label: 'health_check', description: 'Session health score with error pattern diagnosis.',
+    parameters: { type: 'object', properties: {} }, execute: async () => formatHealth() })
+  pi.registerTool({ name: 'health_diagnose', label: 'health_diagnose', description: 'Diagnose session errors — patterns, tool reliability, suggestions.',
+    parameters: { type: 'object', properties: {} }, execute: async () => formatDiagnosis() })
 }
