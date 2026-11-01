@@ -9,7 +9,8 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "https://github.com/artale93/pi-health.git"
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-health"
   },
   "files": [
     "src/extension.ts"
@@ -32,5 +33,12 @@
     "test": "pi -ne --no-tools -e \"src/extension.ts\" -p \"reply with one word: loaded\"",
     "build": "echo \"build ok\""
   },
-  "dependencies": {}
+  "dependencies": {},
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-health",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
