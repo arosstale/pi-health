@@ -3,7 +3,17 @@
   "version": "1.1.0",
   "description": "Session health with error diagnosis for Pi. Detects error patterns, warns on degradation, tracks tool reliability.",
   "keywords": [
-    "pi-package"
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "health",
+    "session",
+    "error",
+    "diagnosis",
+    "detects",
+    "patterns",
+    "warns",
+    "degradation"
   ],
   "license": "MIT",
   "author": "artale",
