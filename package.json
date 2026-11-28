@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-health",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Session health with error diagnosis for Pi. Detects error patterns, warns on degradation, tracks tool reliability.",
   "keywords": [
     "pi-package",
@@ -19,8 +19,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-health"
+    "url": "git+https://github.com/arosstale/pi-health.git"
   },
   "files": [
     "src/extension.ts"
@@ -44,9 +43,9 @@
     "build": "echo \"build ok\""
   },
   "dependencies": {},
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-health",
+  "homepage": "https://github.com/arosstale/pi-health#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-health/issues"
   },
   "publishConfig": {
     "access": "public"
